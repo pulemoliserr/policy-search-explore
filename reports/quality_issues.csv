@@ -1,0 +1,75 @@
+file,line,chunk_id,severity,check,message
+atp.jsonl,4,atp-004,warning,passage_length,229 words: outside the 100-200 target; review context before changing.
+atp.jsonl,5,atp-005,warning,passage_length,95 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,18,atp-018,warning,passage_length,230 words: outside the 100-200 target; review context before changing.
+atp.jsonl,19,atp-019,warning,passage_length,226 words: outside the 100-200 target; review context before changing.
+atp.jsonl,22,atp-022,warning,passage_length,209 words: outside the 100-200 target; review context before changing.
+atp.jsonl,29,atp-029,warning,passage_length,65 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,31,atp-031,warning,passage_length,219 words: outside the 100-200 target; review context before changing.
+atp.jsonl,32,atp-032,warning,passage_length,99 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,37,atp-037,warning,passage_length,68 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,47,atp-047,warning,passage_length,261 words: outside the 100-200 target; review context before changing.
+atp.jsonl,53,atp-053,warning,passage_length,226 words: outside the 100-200 target; review context before changing.
+atp.jsonl,55,atp-055,warning,passage_length,71 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,56,atp-056,warning,passage_length,210 words: outside the 100-200 target; review context before changing.
+atp.jsonl,58,atp-058,warning,passage_length,55 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,62,atp-062,warning,passage_length,203 words: outside the 100-200 target; review context before changing.
+atp.jsonl,65,atp-065,warning,passage_length,50 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,69,atp-069,warning,passage_length,222 words: outside the 100-200 target; review context before changing.
+atp.jsonl,70,atp-070,warning,passage_length,70 words: under the 100-word minimum target; review context before changing.
+atp.jsonl,72,atp-072,warning,passage_length,201 words: outside the 100-200 target; review context before changing.
+atp.jsonl,79,atp-079,warning,passage_length,64 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,5,mra-005,warning,passage_length,210 words: outside the 100-200 target; review context before changing.
+mra.jsonl,8,mra-008,warning,passage_length,88 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,15,mra-015,warning,passage_length,77 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,20,mra-020,warning,passage_length,48 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,21,mra-021,warning,passage_length,58 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,22,mra-022,warning,passage_length,53 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,26,mra-026,warning,passage_length,66 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,28,mra-028,warning,passage_length,29 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,29,mra-029,warning,passage_length,47 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,34,mra-034,warning,passage_length,85 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,35,mra-035,warning,passage_length,41 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,36,mra-036,warning,passage_length,21 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,38,mra-038,warning,passage_length,218 words: outside the 100-200 target; review context before changing.
+mra.jsonl,39,mra-039,warning,passage_length,92 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,43,mra-043,warning,passage_length,64 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,45,mra-045,warning,passage_length,55 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,46,mra-046,warning,passage_length,83 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,47,mra-047,warning,passage_length,88 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,50,mra-050,warning,passage_length,85 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,51,mra-051,warning,passage_length,87 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,52,mra-052,warning,passage_length,37 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,56,mra-056,warning,passage_length,51 words: under the 100-word minimum target; review context before changing.
+mra.jsonl,57,mra-057,warning,passage_length,227 words: outside the 100-200 target; review context before changing.
+mra.jsonl,58,mra-058,warning,passage_length,206 words: outside the 100-200 target; review context before changing.
+mra.jsonl,60,mra-060,warning,passage_length,88 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,3,nrct-003,warning,passage_length,86 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,7,nrct-007,warning,passage_length,76 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,10,nrct-010,warning,passage_length,88 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,14,nrct-014,warning,passage_length,53 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,19,nrct-019,warning,passage_length,70 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,25,nrct-025,warning,passage_length,61 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,26,nrct-026,warning,passage_length,209 words: outside the 100-200 target; review context before changing.
+nrct.jsonl,28,nrct-028,warning,passage_length,46 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,31,nrct-031,warning,passage_length,243 words: outside the 100-200 target; review context before changing.
+nrct.jsonl,35,nrct-035,warning,passage_length,96 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,39,nrct-039,warning,passage_length,14 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,40,nrct-040,warning,passage_length,91 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,41,nrct-041,warning,passage_length,82 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,42,nrct-042,warning,passage_length,68 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,46,nrct-046,warning,passage_length,63 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,53,nrct-053,warning,passage_length,66 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,54,nrct-054,warning,passage_length,93 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,59,nrct-059,warning,passage_length,217 words: outside the 100-200 target; review context before changing.
+nrct.jsonl,73,nrct-073,warning,passage_length,228 words: outside the 100-200 target; review context before changing.
+nrct.jsonl,85,nrct-085,warning,passage_length,95 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,86,nrct-086,warning,passage_length,72 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,94,nrct-094,warning,passage_length,60 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,95,nrct-095,warning,passage_length,52 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,96,nrct-096,warning,passage_length,45 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,100,nrct-100,warning,passage_length,242 words: outside the 100-200 target; review context before changing.
+nrct.jsonl,101,nrct-101,warning,passage_length,91 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,102,nrct-102,warning,passage_length,96 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,104,nrct-104,warning,passage_length,77 words: under the 100-word minimum target; review context before changing.
+nrct.jsonl,105,nrct-105,warning,passage_length,40 words: under the 100-word minimum target; review context before changing.

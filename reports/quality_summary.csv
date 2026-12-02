@@ -1,0 +1,5 @@
+doc_id,file,status,records,text,contact,table_row,total_words,min_words,mean_words,max_words,errors,warnings
+atp,atp.jsonl,review,79,69,4,6,11735,19,148.5,261,0,20
+fleet,fleet.jsonl,ok,6,0,0,6,447,68,74.5,79,0,0
+mra,mra.jsonl,review,67,48,13,6,6439,6,96.1,227,0,25
+nrct,nrct.jsonl,review,106,91,0,15,13170,14,124.2,243,0,29

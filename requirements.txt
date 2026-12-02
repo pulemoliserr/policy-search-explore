@@ -1,0 +1,7 @@
+# Python 3.11. Ask Visham before adding a library, so we never edit this file at the same time.
+pymupdf
+pyyaml
+pytest
+chromadb
+ollama
+streamlit

@@ -1,0 +1,4 @@
+# Only what the hosted keyword preview needs (Streamlit Community Cloud reads this file,
+# because it sits next to the entry point). The full pipeline uses ../requirements.txt.
+streamlit==1.67.0
+pyyaml

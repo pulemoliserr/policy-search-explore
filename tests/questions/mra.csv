@@ -1,0 +1,6 @@
+question,expected_doc_ids,expected_section,answerable,notes
+How far in advance should I book assistance?,mra,Assistance: what is available and how to get it,yes,"Answer: two hours before travelling is recommended; p. 6"
+What discount applies to an Anytime Day Return for a blind or visually impaired passenger and their companion?,mra,"For those who are blind or visually impaired",yes,"Answer: 50% off the adult fare; table row, p. 13"
+"What are the maximum width, length, and weight of a wheelchair, powerchair, or scooter, and what turning radius must scooters meet?",mra,Wheelchairs/powerchairs and mobility scooters,yes,"Answer: 700 mm wide, 1,200 mm long, 300 kg including the user, and a turning radius no more than 1,500 mm; p. 15"
+"At an unstaffed station, which Help Point button should I use for immediate assistance?",mra,At unstaffed stations,yes,"Answer: use the green emergency button; p. 18"
+What can GTR offer if my booked assistance was not delivered as expected?,mra,Feedback – If something goes wrong with your assistance,yes,"Answer: an apology, gesture of goodwill, refund or partial refund, or other appropriate compensation; p. 24"

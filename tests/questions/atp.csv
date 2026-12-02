@@ -1,0 +1,6 @@
+question,expected_doc_ids,expected_section,answerable,notes
+What number do Thameslink passengers call to book assistance?,atp,A.1,yes,"Answer: 0800 058 2844 (NGT Text 0800 138 1018), p. 6; contact passage, number must be quoted exactly"
+A passenger needs help at an unstaffed station. What can they do?,atp;mra,A.2.4; At unstaffed stations,yes,"Answer: use the Help Point (blue button for information, green for emergencies and assisted travel), pp. 17-18"
+A blind passenger and their companion want an Anytime Day Return. What discount do they get?,atp,A.3,yes,"Answer: 50% off the adult fare, p. 20; table row"
+Is a mobility scooter too big for our trains if it is 750 mm wide?,atp,A.5,yes,"Answer: yes, the limit is width 700 mm, length 1,200 mm, 300 kg including the user, turning radius 1,500 mm, p. 23; staff wording (too big) differs from the document (dimensions)"
+Booked assistance did not turn up. Can the passenger claim anything?,atp,A.8,yes,"Answer: yes, redress for failed assistance, separate from Delay Repay, p. 27"

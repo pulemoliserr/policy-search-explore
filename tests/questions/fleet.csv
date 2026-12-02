@@ -1,0 +1,11 @@
+question,expected_doc_ids,expected_section,answerable,notes
+Does the Thameslink Class 700 have an accessible toilet?,fleet,Thameslink Class 700,yes,Accessible toilet is listed as Yes
+Which train classes do not have a standard toilet?,fleet,Great Northern Class 717,yes,Standard toilet is listed as No
+Is on-train staff available on Southern Class 377/387?,fleet,Southern Class 377/387,yes,The document says Check with staff
+Does Southern Class 171 have on-train staff?,fleet,Southern Class 171,yes,On-train staff is listed as Yes
+Which train classes have no on-train staff?,fleet,Great Northern Class 387/379; Great Northern Class 717; Thameslink Class 700,yes,On-train staff is listed as No
+Do all six train classes have a boarding ramp?,fleet,Southern Class 377/387; Southern Class 171; Gatwick Express Class 387; Great Northern Class 387/379; Great Northern Class 717; Thameslink Class 700,yes,Boarding ramp is listed as Yes for all six classes
+Which train classes have a dedicated accessible carriage with space for a wheelchair user?,fleet,Southern Class 377/387; Southern Class 171; Gatwick Express Class 387; Great Northern Class 387/379; Great Northern Class 717; Thameslink Class 700,yes,The feature is listed as Yes for all six classes
+Are scooters and mobility aids accepted on Thameslink Class 700?,fleet,Thameslink Class 700,yes,The document says Yes; see policy online
+Which routes are served by Southern Class 171?,fleet,Southern Class 171,yes,Routes include London Bridge to Uckfield and Ashford to Eastbourne (Marsh Link) services
+Does Great Northern Class 717 have an accessible toilet?,fleet,Great Northern Class 717,yes,Accessible toilet is listed as No

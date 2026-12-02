@@ -1,0 +1,2 @@
+question,expected_doc_ids,expected_section,answerable,notes
+Can I get a refund if my train is cancelled?,nrct,Condition 30,yes,example row - delete

@@ -1,0 +1,32 @@
+# Document register: the four source documents (agreed at status meeting 3)
+# version_date comes from the document itself (cover or effective date), never from the PDF file metadata.
+# Source PDFs: shared Drive folder "Information sources"
+
+documents:
+  - doc_id: nrct
+    doc_title: National Rail Conditions of Travel
+    publisher: National Rail
+    version_date: "2025-11"        # effective from 23 November 2025
+    version_id: nrct-2025-11
+    file: data/pdfs/national_rail_conditions_of_travel_2025.pdf
+
+  - doc_id: atp
+    doc_title: Accessible Travel Policy
+    publisher: Govia Thameslink Railway
+    version_date: "2026-04"        # cover: valid from April 2026 (file metadata wrongly says April 2023)
+    version_id: atp-2026-04
+    file: data/pdfs/accessible_travel_policy.pdf
+
+  - doc_id: mra
+    doc_title: Making Rail Accessible
+    publisher: Govia Thameslink Railway
+    version_date: "2026-04"        # valid from April 2026
+    version_id: mra-2026-04
+    file: data/pdfs/making_rail_accessible.pdf
+
+  - doc_id: fleet
+    doc_title: Fleet Accessibility Information
+    publisher: Govia Thameslink Railway
+    version_date: "2026-04"        # updated April 2026
+    version_id: fleet-2026-04
+    file: data/pdfs/fleet_accessibility_information.pdf
